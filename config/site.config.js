@@ -19,7 +19,7 @@ window.IA_CONFIG = {
     location: "Lahore, Pakistan",
     email: "support@infotainmentacademy.live",
     childProductName: "GameCode",
-    childProductUrl: "../Game Code/index.html",
+    childProductUrl: "https://gamecode-site.vercel.app",
     copyright: "© 2026 Infotainment Academy. All rights reserved.",
   },
 
@@ -53,7 +53,7 @@ window.IA_CONFIG = {
     ],
     secondaryAction: {
       label: "GameCode",
-      href: "../Game Code/index.html",
+      href: "https://gamecode-site.vercel.app",
       newWindow: true,
     },
     primaryAction: {
@@ -155,7 +155,7 @@ window.IA_CONFIG = {
           "Opens the dedicated GameCode product portal",
         ],
         ctaLabel: "Launch GameCode",
-        ctaHref: "../Game Code/index.html",
+        ctaHref: "https://gamecode-site.vercel.app",
         newWindow: true,
         variant: "accent",
         featured: true,
@@ -399,7 +399,7 @@ window.IA_CONFIG = {
       "Opens in its own product website with full details and plans",
     ],
     ctaLabel: "Open GameCode in New Window",
-    ctaHref: "../Game Code/index.html",
+    ctaHref: "https://gamecode-site.vercel.app",
     newWindow: true,
   },
 
@@ -500,7 +500,7 @@ window.IA_CONFIG = {
     primaryLabel: "Let's Talk",
     primaryHref: "#contact",
     secondaryLabel: "Open GameCode Website",
-    secondaryHref: "../Game Code/index.html",
+    secondaryHref: "https://gamecode-site.vercel.app",
     secondaryNewWindow: true,
   },
 
@@ -534,7 +534,7 @@ window.IA_CONFIG = {
       {
         title: "Products & Ecosystem",
         links: [
-          { label: "GameCode (Build It Yourself)", href: "../Game Code/index.html", newWindow: true },
+          { label: "GameCode (Build It Yourself)", href: "https://gamecode-site.vercel.app", newWindow: true },
           { label: "Paid Pilot (4–6 Weeks)", href: "#ways-to-build" },
           { label: "Shogun UE5 Demo", href: "#portfolio" },
           { label: "Ready UE5 Codebases", href: "#portfolio" },
