@@ -1,0 +1,44 @@
+/* ============================================================================
+ * Infotainment Academy — Subtle Editorial Motion
+ * ============================================================================ */
+
+.typed-cursor {
+  display: inline-block;
+  margin-left: 3px;
+  width: 3px;
+  height: 0.9em;
+  background: var(--ia-accent-bright);
+  vertical-align: -0.08em;
+  animation: ia-blink 1s step-end infinite;
+}
+
+@keyframes ia-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity var(--t-slow) var(--ease-out), transform var(--t-slow) var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .typed-cursor {
+    animation: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
